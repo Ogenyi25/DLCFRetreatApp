@@ -54,9 +54,9 @@
     "webpack-dev-server": "^2.7.1"
   },
   "scripts": {
-    "dev": "webpack-dev-server -d --hot",
-    "start": "webpack-dev-server --env.dev --open --hot --colors --inline",
-    "build": "webpack -p",
+    "dev": "node init && webpack-dev-server -d --hot",
+    "start": "node init && webpack-dev-server --env.dev --open --hot --colors --inline",
+    "build": "node init && webpack -p",
     "clean": "rimraf ./build"
   },
   "eslintConfig": {
