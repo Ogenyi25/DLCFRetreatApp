@@ -4,9 +4,9 @@
   "description": "DLCF Retreat App",
   "main": "server/index.js",
   "scripts": {
-    "start": "node dist/index.js",
-    "dev": "concurrently \"nodemon --exec babel-node server/index.js\" \"cd client && npm run dev\"",
-    "build": "babel server -d dist",
+    "start": "node init && node dist/index.js",
+    "dev": "node init && concurrently \"nodemon --exec babel-node server/index.js\" \"cd client && npm run dev\"",
+    "build": "node init && babel server -d dist",
     "server": "nodemon --exec babel-node server/index.js",
     "test": "test"
   },
